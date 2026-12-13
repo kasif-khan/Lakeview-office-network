@@ -29,22 +29,22 @@ My job was to design a network the clinic could buy and install, then prove it w
 | 999 | Native (unused) | n/a | n/a | n/a |
 | WAN | ISP link | 203.0.113.0/30 | 203.0.113.1 | n/a |
 
-## 3. Equipment list (estimated CAD prices, Dec 2026)
+## 3. Equipment list (CAD prices checked Oct to Dec 2026)
 
 | Item | Model (example) | Qty | Approx. price | Why |
 |---|---|---|---|---|
-| Router / firewall | Ubiquiti Cloud Gateway Ultra (or Cisco RV-series) | 1 | $180 | Routing, DHCP, NAT, firewall rules, VLANs |
-| PoE switch | 24-port managed PoE switch (UniFi USW-24-PoE or Cisco CBS250-24P) | 1 | $550 | VLANs and trunks; powers the APs and phones over the cable |
-| Wi-Fi access points | Ubiquiti U6+ (Wi-Fi 6) | 2 | $360 | Covers one floor; each broadcasts Staff and Guest SSIDs |
-| UPS | APC Back-UPS Pro 1500VA | 1 | $320 | Keeps the network and phones up through short outages |
-| Wall rack | 9U wall-mount rack | 1 | $180 | Keeps gear secure and tidy |
-| Patch panel + patch cords | 24-port Cat6 panel + 24 short cords | 1 | $120 | Clean, labelled cabling |
-| Cat6 cable runs | 305 m box + jacks | 1 | $250 | Drops to each desk and AP |
-| **Hardware total** | | | **~$1,960** | |
+| Router / firewall | Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra) | 1 | $186 ([Ubiquiti CA](https://ca.store.ui.com/ca/en/products/ucg-ultra)) | Routing, DHCP, NAT, firewall rules, VLANs |
+| PoE switch | Ubiquiti UniFi Switch 24 PoE (USW-24-POE) | 1 | $571 ([Ubiquiti CA](https://ca.store.ui.com/ca/en/products/usw-24-poe)) | VLANs and trunks; powers the APs and phones over the cable |
+| Wi-Fi access points | Ubiquiti UniFi U6+ (Wi-Fi 6) | 2 | $284 ($142 each, [Ubiquiti CA](https://ca.store.ui.com/ca/en/products/u6-plus)) | Covers one floor; each broadcasts Staff and Guest SSIDs |
+| UPS | APC Back-UPS Pro 1500VA (BR1500MS2) | 1 | $380 ([Newegg.ca](https://www.newegg.ca/apc-br1500ms2/p/N82E16842301736)) | Keeps the network and phones up through short outages |
+| Wall rack | 9U wall-mount rack | 1 | ~$180 (estimate) | Keeps gear secure and tidy |
+| Patch panel + patch cords | 24-port Cat6 panel + 24 short cords | 1 | ~$120 (estimate) | Clean, labelled cabling |
+| Cat6 cable runs | 305 m box + jacks | 1 | ~$250 (estimate) | Drops to each desk and AP |
+| **Hardware total** | | | **~$1,970** | |
 | Install labour | 1 day | | ~$800 | |
-| **Project total** | | | **~$2,760** | Under the $3,000 budget |
+| **Project total** | | | **~$2,770** | Under the $3,000 budget |
 
-*Prices are estimates. Check current prices at Canada Computers, Amazon.ca or CDW.ca before quoting a client.*
+*Main hardware prices are from the Ubiquiti Canada store (including its surcharge) and Newegg.ca. The rack, patch panel and cable are estimates. Prices change, so re-check before quoting a client.*
 
 ## 4. What I configured in Packet Tracer
 
